@@ -4,6 +4,7 @@ function DeleteTask(button) {
   if (confirm("Delete this task?")) {
     li.remove();
   }
+}
 let tasks = [];
 
 
@@ -16,6 +17,7 @@ function RenderTasks() {
     li.textContent = task;
     list.appendChild(li);
   });
+}
 function AddTask() {
   let input = document.getElementById("taskInput");
   let taskText = input.value;
@@ -32,3 +34,5 @@ function AddTask() {
 
   input.value = "";
 }
+
+console.log("Script loaded");
