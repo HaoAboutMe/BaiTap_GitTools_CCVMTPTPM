@@ -1,5 +1,7 @@
 function EditTask(li) {
   let newText = prompt("Edit task");
 
-  li.firstChild.textContent = newText;
+  if (newText !== "") {
+    li.firstChild.textContent = newText;
+  }
 }
