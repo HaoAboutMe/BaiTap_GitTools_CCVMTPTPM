@@ -1,5 +1,5 @@
 function CompleteTask(li) {
 
-    li.classList.add("done");
+    li.classList.toggle("done");
 
 }
