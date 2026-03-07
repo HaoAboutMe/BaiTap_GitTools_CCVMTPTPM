@@ -1,9 +1,14 @@
+function CompleteTask(li) {
+    li.classList.toggle("done");
+}
+
 function DeleteTask(button) {
   let li = button.parentElement;
 
   if (confirm("Delete this task?")) {
     li.remove();
   }
+}
 let tasks = [];
 
 
@@ -16,6 +21,8 @@ function RenderTasks() {
     li.textContent = task;
     list.appendChild(li);
   });
+}
+
 function AddTask() {
   let input = document.getElementById("taskInput");
   let taskText = input.value;
