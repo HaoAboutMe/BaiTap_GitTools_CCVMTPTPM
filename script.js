@@ -1,4 +1,7 @@
 function DeleteTask(button) {
   let li = button.parentElement;
-  li.remove();
+
+  if (confirm("Delete this task?")) {
+    li.remove();
+  }
 }
