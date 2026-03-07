@@ -1,3 +1,11 @@
+function EditTask(li) {
+  let newText = prompt("Edit task");
+
+  if (newText !== "") {
+    li.firstChild.textContent = newText;
+  }
+}
+
 function CompleteTask(li) {
     li.classList.toggle("done");
 }
